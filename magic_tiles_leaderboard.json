@@ -1,0 +1,66 @@
+[
+  {
+    "username": "ProGamer",
+    "score": 25000,
+    "combo": 180,
+    "accuracy": 96.5,
+    "play_time": 300,
+    "timestamp": 1759390599.3835611
+  },
+  {
+    "username": "Perfectionist",
+    "score": 22000,
+    "combo": 200,
+    "accuracy": 98.9,
+    "play_time": 350,
+    "timestamp": 1759390599.3835611
+  },
+  {
+    "username": "TilesMaster",
+    "score": 18000,
+    "combo": 150,
+    "accuracy": 94.2,
+    "play_time": 250,
+    "timestamp": 1759390599.3835611
+  },
+  {
+    "username": "SpeedDemon",
+    "score": 15000,
+    "combo": 120,
+    "accuracy": 91.8,
+    "play_time": 200,
+    "timestamp": 1759390599.3835611
+  },
+  {
+    "username": "Newbie",
+    "score": 3000,
+    "combo": 30,
+    "accuracy": 75.0,
+    "play_time": 60,
+    "timestamp": 1759390599.3835611
+  },
+  {
+    "username": "jan",
+    "score": 1460,
+    "combo": 3,
+    "accuracy": 76.47058823529412,
+    "play_time": 27,
+    "timestamp": 1759391308.692724
+  },
+  {
+    "username": "jan",
+    "score": 790,
+    "combo": 2,
+    "accuracy": 63.63636363636363,
+    "play_time": 17,
+    "timestamp": 1759391260.4898334
+  },
+  {
+    "username": "jan",
+    "score": 110,
+    "combo": 1,
+    "accuracy": 20.0,
+    "play_time": 9,
+    "timestamp": 1759390599.3835611
+  }
+]
